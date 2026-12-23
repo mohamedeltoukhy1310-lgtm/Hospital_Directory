@@ -1,0 +1,4 @@
+source,raw_rows_used,rejected_rows,clean_rows,facilities_containing_source,reconciles
+OpenStreetMap,493,44,449,449,True
+GeoNames,194,52,142,142,True
+Wikipedia,282,124,158,158,True

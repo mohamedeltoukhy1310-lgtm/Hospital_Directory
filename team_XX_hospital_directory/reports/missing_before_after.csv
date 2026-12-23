@@ -1,0 +1,16 @@
+source,field,rows_before,missing_pct_before,rows_after,missing_pct_after
+OpenStreetMap,name,493,4.1,449,0.0
+OpenStreetMap,phone,493,76.3,449,77.5
+OpenStreetMap,specialty,493,68.0,449,68.2
+OpenStreetMap,district,493,93.3,449,87.3
+OpenStreetMap,coordinates,493,0.0,449,0.0
+GeoNames,name,194,0.0,142,0.0
+GeoNames,phone,194,100.0,142,100.0
+GeoNames,specialty,194,100.0,142,100.0
+GeoNames,district,194,100.0,142,8.5
+GeoNames,coordinates,194,0.0,142,0.0
+Wikipedia,name,282,0.0,158,0.0
+Wikipedia,phone,282,100.0,158,100.0
+Wikipedia,specialty,282,100.0,158,51.9
+Wikipedia,district,282,100.0,158,100.0
+Wikipedia,coordinates,282,100.0,158,100.0

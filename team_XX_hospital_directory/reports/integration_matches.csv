@@ -1,0 +1,60 @@
+﻿stage,eid_a,eid_b,source_a,source_b,name_a,name_b,name_similarity,distance_m,shared_phone,classification,reason,match_basis
+1: OSM <-> GeoNames,osm:node:3214300154,geonames:7929023,OSM,GeoNames,مستشفى 6 اكتوبر,مستشفى 6 أكتوبر,1.0,35.8,,confirmed,similar name within 300 m,name+distance
+1: OSM <-> GeoNames,osm:node:366500797,geonames:7929135,OSM,GeoNames,معهد القلب,معهد القلب,1.0,20.2,,confirmed,similar name within 300 m,name+distance
+1: OSM <-> GeoNames,osm:node:411676470,geonames:7912448,OSM,GeoNames,مستشفى القوات الجوية,مستشفى القوات الجوية,1.0,66.2,,confirmed,similar name within 300 m,name+distance
+1: OSM <-> GeoNames,osm:node:411895460,geonames:7911464,OSM,GeoNames,مستشفي القاهرة التخصصى,مستشفى القاهرة التخصصي,1.0,38.7,,confirmed,similar name within 300 m,name+distance
+1: OSM <-> GeoNames,osm:node:4302150189,geonames:7911638,OSM,GeoNames,مستشفى منشية البكرى العام,مستشفى منشية البكري العام,1.0,23.5,,confirmed,similar name within 300 m,name+distance
+1: OSM <-> GeoNames,osm:node:662158924,geonames:7914145,OSM,GeoNames,مستشفى طلبة البؤث,مستشفى طلبة البعوث,0.941,29.5,,confirmed,similar name within 300 m,name+distance
+1: OSM <-> GeoNames,osm:node:663080305,geonames:7922798,OSM,GeoNames,مستشفى المقطم,مستشفى المقطم,1.0,64.8,,confirmed,similar name within 300 m,name+distance
+1: OSM <-> GeoNames,osm:node:665450260,geonames:7911628,OSM,GeoNames,مستشفى كوبري القبة العسكري,مستشفى كوبري القبة العسكري,1.0,227.8,,confirmed,similar name within 300 m,name+distance
+1: OSM <-> GeoNames,osm:node:741702670,geonames:8025201,OSM,GeoNames,مستشفى مصر للطيران,مستشفى مصر للطيران,1.0,33.9,,confirmed,similar name within 300 m,name+distance
+1: OSM <-> GeoNames,osm:relation:21888387,geonames:7912258,OSM,GeoNames,مستشفى الدمرداش,مستشفى الدمرداش,1.0,285.3,,confirmed,similar name within 300 m,name+distance
+1: OSM <-> GeoNames,osm:way:1121913268,geonames:7929030,OSM,GeoNames,الشبراويشى,مستشفى الشبراويشي,1.0,114.7,,confirmed,similar name within 300 m,name+distance
+1: OSM <-> GeoNames,osm:way:169326443,geonames:7921138,OSM,GeoNames,معهد ناصر,مستشفى معهد ناصر,1.0,23.3,,confirmed,similar name within 300 m,name+distance
+1: OSM <-> GeoNames,osm:way:28661710,geonames:8026212,OSM,GeoNames,مستشفى هليوبولس,مستشفى مليوبوليس,1.0,24.2,,confirmed,similar name within 300 m,name+distance
+1: OSM <-> GeoNames,osm:way:28848108,geonames:7914705,OSM,GeoNames,مستشفي غمرة العسكري ( الاسرائيلي سابقا) بالشرابية,مستشفى غمرة العسكري,0.968,114.9,,confirmed,similar name within 300 m,name+distance
+1: OSM <-> GeoNames,osm:way:29419802,geonames:7921909,OSM,GeoNames,مستشفى شبرة العام,المستشفى النمساوي,0.929,24.3,,confirmed,similar name within 300 m,name+distance
+1: OSM <-> GeoNames,osm:way:29990917,geonames:7912267,OSM,GeoNames,المستشفى اليوناني,المستشفى اليوناني,1.0,58.6,,confirmed,similar name within 300 m,name+distance
+1: OSM <-> GeoNames,osm:way:29990924,geonames:7912266,OSM,GeoNames,المستشفى الإيطالي,المستشفى الايطالي,1.0,19.6,,confirmed,similar name within 300 m,name+distance
+1: OSM <-> GeoNames,osm:way:30065029,geonames:7927187,OSM,GeoNames,مستشفى الهميات,مستشفى الحميات,1.0,69.5,,confirmed,similar name within 300 m,name+distance
+1: OSM <-> GeoNames,osm:way:414001473,geonames:7929041,OSM,GeoNames,مستشفى الشرطة,مستشفى الشرطة,1.0,126.7,,confirmed,similar name within 300 m,name+distance
+1: OSM <-> GeoNames,osm:way:47975460,geonames:8018152,OSM,GeoNames,مستشفى أحمد جلال العسكرى,مستشفى احمد جلال العسكري,1.0,37.2,,confirmed,similar name within 300 m,name+distance
+1: OSM <-> GeoNames,osm:way:48980479,geonames:7929040,OSM,GeoNames,مستشفى العجوزة,مستشفى العجوزة,1.0,19.6,,confirmed,similar name within 300 m,name+distance
+1: OSM <-> GeoNames,osm:way:620531300,geonames:7911493,OSM,GeoNames,مستشفى التأمين الصحى,مستشفى التأمين الصحي,1.0,11.6,,confirmed,similar name within 300 m,name+distance
+1: OSM <-> GeoNames,osm:way:769970922,geonames:8025193,OSM,GeoNames,مستشفى كيلوباترا,مستشفى كليوباترا,0.947,30.9,,confirmed,similar name within 300 m,name+distance
+1: OSM <-> GeoNames,osm:way:769990230,geonames:7929033,OSM,GeoNames,مستشفي مصر الدولي,مستشفى مصر الدولي,1.0,19.5,,confirmed,similar name within 300 m,name+distance
+1: OSM <-> GeoNames,osm:way:773724802,geonames:8025049,OSM,GeoNames,مستشفى فلسطين,مستشفى فلسطين,1.0,28.3,,confirmed,similar name within 300 m,name+distance
+1: OSM <-> GeoNames,osm:way:774871347,geonames:7921922,OSM,GeoNames,المستشفى القبطي,المستشفى القبطى,1.0,17.2,,confirmed,similar name within 300 m,name+distance
+1: OSM <-> GeoNames,osm:way:776123200,geonames:8018946,OSM,GeoNames,مستشفى النزهة الدولي,مستشفى النزهة الدولي,1.0,82.7,,confirmed,similar name within 300 m,name+distance
+1: OSM <-> GeoNames,osm:way:952642438,geonames:7912259,OSM,GeoNames,مستشفي دار الشفا,مستشفى دار الشفاء,0.933,27.6,,confirmed,similar name within 300 m,name+distance
+1: OSM <-> GeoNames,osm:way:97199911,geonames:7922219,OSM,GeoNames,الهلال الاحمر المصرى,مستشفى الهلال الاحمر,1.0,106.8,,confirmed,similar name within 300 m,name+distance
+1: OSM <-> GeoNames,osm:way:97716314,geonames:7911792,OSM,GeoNames,مُستشفى وادي النيل,مستشفى وادي النيل,1.0,129.9,,confirmed,similar name within 300 m,name+distance
+2: (OSM+GeoNames) <-> Wikipedia,osm:node:10033391519,wiki:212,OSM,Wikipedia,المركز الطبى العالمى,The International Medical Center (Cairo - Ismailia Desert Road),1.0,,,confirmed,"very similar name, no coordinates/phone available (name only)",name_only
+2: (OSM+GeoNames) <-> Wikipedia,osm:node:12895489801,wiki:2,OSM,Wikipedia,مستشفى عبدالقادر فهمي,Abdel Kader Fahmy Hospital,0.938,,,confirmed,"very similar name, no coordinates/phone available (name only)",name_only
+2: (OSM+GeoNames) <-> Wikipedia,osm:node:5032097923,wiki:199,OSM,Wikipedia,clean vision laser centre,Clear Vision Laser Center,0.944,,,confirmed,"very similar name, no coordinates/phone available (name only)",name_only
+2: (OSM+GeoNames) <-> Wikipedia,osm:node:678457937,wiki:43,OSM,Wikipedia,مستشفى الميرغنى,El Merghany Hospital,1.0,,,confirmed,"very similar name, no coordinates/phone available (name only)",name_only
+2: (OSM+GeoNames) <-> Wikipedia,geonames:7912258,wiki:30,OSM + GeoNames,Wikipedia,مستشفى الدمرداش,Demerdash Hospital,1.0,,,confirmed,"very similar name, no coordinates/phone available (name only)",name_only
+2: (OSM+GeoNames) <-> Wikipedia,osm:way:1225193484,wiki:72,OSM,Wikipedia,مستشفى جامعة 6 أكتوبر,October 6 University (O6U) Hospital,1.0,,,confirmed,"very similar name, no coordinates/phone available (name only)",name_only
+2: (OSM+GeoNames) <-> Wikipedia,osm:way:1230107731,wiki:70,OSM,Wikipedia,New Cairo Hospital,New Cairo Hospital,1.0,,,confirmed,"very similar name, no coordinates/phone available (name only)",name_only
+2: (OSM+GeoNames) <-> Wikipedia,osm:way:247887880,wiki:20,OSM,Wikipedia,مركز القاهرة الطبى,Cairo Medical Center,1.0,,,confirmed,"very similar name, no coordinates/phone available (name only)",name_only
+2: (OSM+GeoNames) <-> Wikipedia,osm:way:28829872,wiki:12,OSM,Wikipedia,مستشفى الانجلو امريكان,Anglo-American Hospital,1.0,,,confirmed,"very similar name, no coordinates/phone available (name only)",name_only
+2: (OSM+GeoNames) <-> Wikipedia,osm:way:28865204,wiki:281,OSM,Wikipedia,مؤسسة مستشفى سرطان الأطفال,Children's Cancer Hospital Foundation,1.0,,,confirmed,"very similar name, no coordinates/phone available (name only)",name_only
+2: (OSM+GeoNames) <-> Wikipedia,osm:way:29222704,wiki:253,OSM,Wikipedia,مستشفي حلوان للصحة النفسية,Helwan Psychiatric Hospital,1.0,,,confirmed,"very similar name, no coordinates/phone available (name only)",name_only
+2: (OSM+GeoNames) <-> Wikipedia,osm:way:37789099,wiki:55,OSM,Wikipedia,حسبو الدولي,Hassabo International Hospital,0.976,,,confirmed,"very similar name, no coordinates/phone available (name only)",name_only
+2: (OSM+GeoNames) <-> Wikipedia,osm:way:53330987,wiki:82,OSM,Wikipedia,مستشفى الزهيرى,Zohairy Hospital,1.0,,,confirmed,"very similar name, no coordinates/phone available (name only)",name_only
+2: (OSM+GeoNames) <-> Wikipedia,osm:way:59622137,wiki:24,OSM,Wikipedia,مستشفي دار الحكمة,Dar el Hekma Hospital,1.0,,,confirmed,"very similar name, no coordinates/phone available (name only)",name_only
+2: (OSM+GeoNames) <-> Wikipedia,osm:way:768007963,wiki:197,OSM,Wikipedia,العيون الدولي,International Eye Hospital,1.0,,,confirmed,"very similar name, no coordinates/phone available (name only)",name_only
+2: (OSM+GeoNames) <-> Wikipedia,osm:way:769939477,wiki:13,OSM,Wikipedia,المركز الطبى المقاولون العرب,Arab Contractors Medical Center,1.0,,,confirmed,"very similar name, no coordinates/phone available (name only)",name_only
+2: (OSM+GeoNames) <-> Wikipedia,osm:way:769964777,wiki:71,OSM,Wikipedia,مستشفى النيل بدراوى,Nile Badrawi Hospital,1.0,,,confirmed,"very similar name, no coordinates/phone available (name only)",name_only
+2: (OSM+GeoNames) <-> Wikipedia,geonames:8025193,wiki:21,OSM + GeoNames,Wikipedia,مستشفى كيلوباترا,Cleopatra Hospital,1.0,,,confirmed,"very similar name, no coordinates/phone available (name only)",name_only
+2: (OSM+GeoNames) <-> Wikipedia,osm:way:769986409,wiki:49,OSM,Wikipedia,مستشفى الصفا,El Safa Hospital,1.0,,,confirmed,"very similar name, no coordinates/phone available (name only)",name_only
+2: (OSM+GeoNames) <-> Wikipedia,osm:way:771243782,wiki:78,OSM,Wikipedia,مستشفى الشيخ زايد التخصصي,Sheikh Zayed specialized Hospital,1.0,,,confirmed,"very similar name, no coordinates/phone available (name only)",name_only
+2: (OSM+GeoNames) <-> Wikipedia,geonames:8025049,wiki:213,OSM + GeoNames,Wikipedia,مستشفى فلسطين,Palestine Hospital (Long Term Care),1.0,,,confirmed,"very similar name, no coordinates/phone available (name only)",name_only
+2: (OSM+GeoNames) <-> Wikipedia,geonames:7921922,wiki:22,OSM + GeoNames,Wikipedia,المستشفى القبطي,Coptic Hospital,1.0,,,confirmed,"very similar name, no coordinates/phone available (name only)",name_only
+2: (OSM+GeoNames) <-> Wikipedia,geonames:8018946,wiki:47,OSM + GeoNames,Wikipedia,مستشفى النزهة الدولي,El Nozha International Hospital,1.0,,,confirmed,"very similar name, no coordinates/phone available (name only)",name_only
+2: (OSM+GeoNames) <-> Wikipedia,osm:way:900302929,wiki:16,OSM,Wikipedia,مستشفى بهمان,Behman Hospital,1.0,,,confirmed,"very similar name, no coordinates/phone available (name only)",name_only
+2: (OSM+GeoNames) <-> Wikipedia,geonames:7912259,wiki:29,OSM + GeoNames,Wikipedia,مستشفي دار الشفا,Dar El Shefa Hospital,1.0,,,confirmed,"very similar name, no coordinates/phone available (name only)",name_only
+2: (OSM+GeoNames) <-> Wikipedia,geonames:7922219,wiki:73,OSM + GeoNames,Wikipedia,الهلال الاحمر المصرى,Red Crescent,1.0,,,confirmed,"very similar name, no coordinates/phone available (name only)",name_only
+2: (OSM+GeoNames) <-> Wikipedia,geonames:7912242,wiki:4,GeoNames,Wikipedia,مستشفى عين شمس التخصصي,Ain Shams Specialized Hospital,0.952,,,confirmed,"very similar name, no coordinates/phone available (name only)",name_only
+2: (OSM+GeoNames) <-> Wikipedia,geonames:7912268,wiki:81,GeoNames,Wikipedia,مستشفى الزهراء الجامعي,Zahraa University Hospital,0.97,,,confirmed,"very similar name, no coordinates/phone available (name only)",name_only
+2: (OSM+GeoNames) <-> Wikipedia,geonames:7921081,wiki:65,GeoNames,Wikipedia,مستشفى مصر الدولي,Misr International,1.0,,,confirmed,"very similar name, no coordinates/phone available (name only)",name_only

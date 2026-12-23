@@ -1,0 +1,36 @@
+﻿source,step,column,rule,rows_affected,example_before,example_after
+OpenStreetMap,clean_text,name,NFKC + hidden chars + Arabic digits + whitespace,3,"عيادة الدكتور ""الأيمن فتحي حسين""","عيادة الدكتور ""الأيمن فتحي حسين"
+OpenStreetMap,clean_text,name_ar,NFKC + hidden chars + Arabic digits + whitespace,2,"عيادة الدكتور ""الأيمن فتحي حسين""","عيادة الدكتور ""الأيمن فتحي حسين"
+OpenStreetMap,clean_text,name_en,NFKC + hidden chars + Arabic digits + whitespace,1,المركز الطبي ٢,المركز الطبي 2
+OpenStreetMap,clean_text,district,NFKC + hidden chars + Arabic digits + whitespace,6,مصر الجديده,مصر الجديده
+OpenStreetMap,clean_text,specialty,NFKC + hidden chars + Arabic digits + whitespace,0,,
+OpenStreetMap,split_name_by_script,name_ar,name_ar empty & name has Arabic letters -> copy name,93,None,عيادة دكتور رفيق سليمان
+OpenStreetMap,split_name_by_script,name_en,name_en empty & name is Latin only -> copy name,48,None,Al Ahram Scan
+OpenStreetMap,collect_phone_tags,phone_raw,combine phone + mobile + contact:phone + contact:mobile tags (source data only),10,+20 2 3742 6664;+20 102 085 7272,+20 2 3742 6664;+20 102 085 7272 ; +20 102 085 7272
+OpenStreetMap,phone_to_e164,phone_primary,Egypt E.164 normalisation (see section 2),107,+201006776555,+201006776555
+OpenStreetMap,dates_to_utc,source_date_utc,osm_check_date: explicit %Y-%m-%d = local calendar day (Africa/Cairo) -> UTC timestamp; invalid dates -> reports/invalid_dates.csv,33,2026-08-01,2026-07-31T21:00:00Z
+OpenStreetMap,map_specialty,specialty_canonical,split on ';' and map to controlled vocabulary,148,,
+OpenStreetMap,to_numeric,latitude,"string -> float, round 6 dp",442,30.0624158,30.062416
+OpenStreetMap,to_numeric,longitude,"string -> float, round 6 dp",443,31.2098013,31.209801
+OpenStreetMap,governorate_from_tags,governorate,literal Cairo/Giza value of addr:province / addr:state / addr:city (never guessed from coordinates),59,,
+OpenStreetMap,reject_missing_name,(row),reject rows: missing_name,20,osm:node:523254716,-> rejected
+OpenStreetMap,reject_veterinary,(row),reject rows: not_human_healthcare (veterinary),6,osm:node:5503724260,-> rejected
+OpenStreetMap,reject_missing_coordinates,(row),reject rows: missing_or_invalid_coordinates,0,,-> rejected
+OpenStreetMap,reject_outside_bbox,(row),reject rows: outside_greater_cairo_bbox,2,osm:node:12357083901,-> rejected
+OpenStreetMap,dedup_fill,(various),fill empty fields of kept record from its confirmed duplicates,0,,
+OpenStreetMap,dedup_reject_confirmed_duplicates,(row),reject rows: dedup_reject_confirmed_duplicates,16,osm:node:5134666532,-> rejected
+GeoNames,arabic_aliases,name_ar,"first Arabic alternate name -> name_ar, rest -> aliases_ar",191,,
+GeoNames,to_numeric,latitude,"string -> float, round 6 dp",0,,
+GeoNames,to_numeric,longitude,"string -> float, round 6 dp",0,,
+GeoNames,dates_to_utc,source_date_utc,geonames_modification_date: explicit %Y-%m-%d = local calendar day (Africa/Cairo) -> UTC timestamp; invalid dates -> reports/invalid_dates.csv,194,1997-08-11,1997-08-10T21:00:00Z
+GeoNames,phones,phone_*,GeoNames has no phone field -> left empty (never invented),194,,
+GeoNames,reject_missing_coordinates,(row),reject rows: missing_or_invalid_coordinates,0,,-> rejected
+GeoNames,reject_outside_bbox,(row),reject rows: outside_greater_cairo_bbox,50,geonames:8199812,-> rejected
+GeoNames,dedup_fill,(various),fill empty fields of kept record from its confirmed duplicates,0,,
+GeoNames,dedup_reject_confirmed_duplicates,(row),reject rows: dedup_reject_confirmed_duplicates,2,geonames:7927399,-> rejected
+Wikipedia,clean_text,hospital_name,"remove citation marks [n], bullets, hidden chars",23,57357,
+Wikipedia,split_locality,locality_hint,text after first comma -> locality_hint,38,"Ain Shams Specialized Hospital , Abbasia",Ain Shams Specialized Hospital
+Wikipedia,reject_empty_name,(row),reject rows: empty_or_too_short_name,1,wiki:1,-> rejected
+Wikipedia,reject_non_facility,(row),reject rows: non_facility_entry (group label/heading),1,wiki:84,-> rejected
+Wikipedia,reject_outside_scope_section,(row),reject rows: reject_outside_scope_section,110,wiki:83,-> rejected
+Wikipedia,dedup_reject_same_name_same_section,(row),reject rows: dedup_reject_same_name_same_section,12,wiki:205,-> rejected

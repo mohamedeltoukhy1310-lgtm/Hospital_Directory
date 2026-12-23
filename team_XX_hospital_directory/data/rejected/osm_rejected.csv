@@ -1,0 +1,45 @@
+﻿record_id,source,facility_type,name_original,name_display,name_ar,name_en,aliases_ar,aliases_en,latitude,longitude,phone_raw,phone_primary,phones_all,hotlines,phone_status,specialty_raw,specialty_canonical,specialty_unmapped,district,governorate,city_or_group,subsection,locality_hint,location_status,wikipedia_url,merged_duplicate_ids,source_date_utc,source_date_kind,reject_reason
+osm:node:523254716,OpenStreetMap,hospital,,,,,,,30.062687,31.327014,,,,,missing,,,,,,,,,,,,,,missing_name
+osm:node:687745925,OpenStreetMap,hospital,,,,,,,30.066472,31.19511,,,,,missing,,,,,,,,,,,,,,missing_name
+osm:node:4548163608,OpenStreetMap,clinic,,,,,,,30.064185,31.275283,+224825471,,,,invalid_non_egypt,,,,,,,,,,,,,,missing_name
+osm:node:5219636024,OpenStreetMap,clinic,,,,,,,29.957319,31.271427,,,,,missing,,,,,,,,,,,,,,missing_name
+osm:node:6582032777,OpenStreetMap,hospital,,,,,,,30.016004,31.291753,,,,,missing,,,,المقطم,Cairo,,,,,,,,,missing_name
+osm:node:6691724883,OpenStreetMap,clinic,,,,,,,29.962399,31.316421,,,,,missing,,,,طره,Cairo,,,,,,,,,missing_name
+osm:node:6810153717,OpenStreetMap,clinic,,,,,,,29.841567,31.339622,,,,,missing,,,,,,,,,,,,,,missing_name
+osm:node:9612404216,OpenStreetMap,hospital,,,,,,,30.101728,31.323765,,,,,missing,,,,مصر الجديده,Cairo,,,,,,,,,missing_name
+osm:node:11589018926,OpenStreetMap,hospital,,,,,,,29.829117,31.292216,,,,,missing,,,,,,,,,,,,,,missing_name
+osm:node:13294691865,OpenStreetMap,clinic,,,,,,,29.845508,31.330021,,,,,missing,,,,,,,,,,,,,,missing_name
+osm:node:14393698094,OpenStreetMap,clinic,,,,,,,29.98567,31.438906,,,,,missing,,,,,,,,,,,,,,missing_name
+osm:way:51218980,OpenStreetMap,hospital,,,,,,,29.840025,31.32342,,,,,missing,,,,,,,,,,,,,,missing_name
+osm:way:497855286,OpenStreetMap,hospital,,,,,,,30.049534,31.496347,,,,,missing,,,,,,,,,,,,,,missing_name
+osm:way:772537746,OpenStreetMap,hospital,,,,,,,30.054188,31.247295,,,,,missing,,,,,,,,,,,,,,missing_name
+osm:way:1003961952,OpenStreetMap,hospital,,,,,,,30.054301,31.215473,,,,,missing,,,,,,,,,,,,,,missing_name
+osm:way:1127997657,OpenStreetMap,hospital,,,,,,,30.055556,31.331153,,,,,missing,,,,,,,,,,,,,,missing_name
+osm:way:1231051375,OpenStreetMap,clinic,,,,,,,30.042897,30.99388,,,,,missing,,,,,,,,,,,,,,missing_name
+osm:way:1583261940,OpenStreetMap,hospital,,,,,,,30.045292,31.227436,,,,,missing,,,,,,,,,,,,,,missing_name
+osm:relation:10719660,OpenStreetMap,hospital,,,,,,,30.106311,31.337158,,,,,missing,,,,,,,,,,,,,,missing_name
+osm:relation:11767275,OpenStreetMap,clinic,,,,,,,30.08344,31.63736,,,,,missing,,,,,,,,,,,,,,missing_name
+osm:node:5503724260,OpenStreetMap,hospital,GERMAN VETERINARY HOSPITAL EGYPT,GERMAN VETERINARY HOSPITAL EGYPT,,GERMAN VETERINARY HOSPITAL EGYPT,,,30.033596,31.011445,,,,,missing,veterinarian;vet,,veterinarian;vet,,,,,,,,,,,not_human_healthcare (veterinary)
+osm:node:14324423881,OpenStreetMap,clinic,دكتور احمد عبد الحليم بيطري,دكتور احمد عبد الحليم بيطري,دكتور احمد عبد الحليم بيطري,Dr. Ahmed Abd al Halim,,,29.99221,31.140324,+20 109 377 0727;+20 102 018 2450;+20 112 888 2082,+201093770727,+201093770727 | +201020182450 | +201128882082,,valid,veterinary_medicine,,veterinary_medicine,,,,,,,,,,,not_human_healthcare (veterinary)
+osm:node:14324451828,OpenStreetMap,clinic,دكتور محمد حاتم بيطري,دكتور محمد حاتم بيطري,دكتور محمد حاتم بيطري,Dr. Mohamed Hatem,,,29.992234,31.140337,+20 109 377 0727;+20 102 018 2450;+20 112 888 2082,+201093770727,+201093770727 | +201020182450 | +201128882082,,valid,veterinary_medicine,,veterinary_medicine,,,,,,,,,,,not_human_healthcare (veterinary)
+osm:node:14324468161,OpenStreetMap,clinic,دكتورة ندى بيطري,دكتورة ندى بيطري,دكتورة ندى بيطري,Dr. Nada,,,29.992206,31.140355,+20 109 377 0727;+20 102 018 2450;+20 112 888 2082,+201093770727,+201093770727 | +201020182450 | +201128882082,,valid,veterinary_medicine,,veterinary_medicine,,,,,,,,,,,not_human_healthcare (veterinary)
+osm:node:14324476410,OpenStreetMap,clinic,All Pets,All Pets,عيادة اول بيتس بيطري,All Pets,,,29.992183,31.140326,+20 109 377 0727;+20 102 018 2450;+20 112 888 2082,+201093770727,+201093770727 | +201020182450 | +201128882082,,valid,veterinary_medicine,,veterinary_medicine,,,,,,,,,,,not_human_healthcare (veterinary)
+osm:node:14324476563,OpenStreetMap,clinic,دكتورة نسمة اكرم بيطري,دكتورة نسمة اكرم بيطري,دكتورة نسمة اكرم بيطري,Dr. Nesma Akram,,,29.992174,31.140361,+20 109 377 0727;+20 102 018 2450;+20 112 888 2082,+201093770727,+201093770727 | +201020182450 | +201128882082,,valid,veterinary_medicine,,veterinary_medicine,,,,,,,,,,,not_human_healthcare (veterinary)
+osm:node:12357083901,OpenStreetMap,clinic,وحدة الرعاية الصحية الأولية بالقبالة,وحدة الرعاية الصحية الأولية بالقبالة,وحدة الرعاية الصحية الأولية بالقبالة,,,,28.35004,28.965152,,,,,missing,,,,,,,,,,,,,,outside_greater_cairo_bbox
+osm:way:952622771,OpenStreetMap,hospital,مستشفي الصف المركزي,مستشفي الصف المركزي,مستشفي الصف المركزي,Al Saff Central Hospital,,,29.58343,31.284199,,,,,missing,,,,,,,,,,,,,,outside_greater_cairo_bbox
+osm:node:5134666532,OpenStreetMap,hospital,مركز طبي الحى الثامن,مركز طبي الحى الثامن,مركز طبي الحى الثامن,,,,30.055335,31.357639,,,,,missing,,,,,,,,,,,,,,duplicate_of:osm:node:5134665947
+osm:node:5314820047,OpenStreetMap,clinic,مجمع جمال الدين الافغاني,مجمع جمال الدين الافغاني,مجمع جمال الدين الافغاني,,,,30.096675,31.328127,,,,,missing,,,,,,,,,,,,,,duplicate_of:osm:node:9764636806
+osm:node:5383244422,OpenStreetMap,hospital,,Golf Memorial Hospital,,Golf Memorial Hospital,,,30.079024,31.337284,,,,,missing,,,,,,,,,,,,,,duplicate_of:osm:node:5383243322
+osm:node:9974961422,OpenStreetMap,hospital,مستشفى الحلميه العسكرى,مستشفى الحلميه العسكرى,مستشفى الحلميه العسكرى,,,,30.113921,31.318202,,,,,missing,,,,,,,,,,,,,,duplicate_of:osm:node:4643156891
+osm:node:10033391518,OpenStreetMap,clinic,عيادة جراحة اورام العظام اد/ محمد عبدالرحمن مصطفى الننى,عيادة جراحة اورام العظام اد/ محمد عبدالرحمن مصطفى الننى,عيادة جراحة اورام العظام اد/ محمد عبدالرحمن مصطفى الننى,Musculoskeletal Oncology Clinic Prof DR / Mohamed Abdel Rahman Mostafa Elniny,,,30.075897,31.307917,,,,,missing,,,,,,,,,,,,,,duplicate_of:osm:node:10033391517
+osm:node:12952212933,OpenStreetMap,hospital,عيادة الجراحة,عيادة الجراحة,عيادة الجراحة,,,,30.031874,31.228293,,,,,missing,surgery,Surgery,,,,,,,,,,,,duplicate_of:osm:node:12952212932
+osm:node:12952409493,OpenStreetMap,hospital,عيادة العلاج الطبيعى,عيادة العلاج الطبيعى,عيادة العلاج الطبيعى,,,,30.032239,31.228,,,,,missing,physiotherapy,Physical Therapy,,,,,,,,,,,,duplicate_of:osm:node:12952190989
+osm:node:14197914500,OpenStreetMap,clinic,دكتور مصطفى السمين نساء وتوليد,دكتور مصطفى السمين نساء وتوليد,دكتور مصطفى السمين نساء وتوليد,Dr. Mostafa al Semin,,,30.010301,31.139784,+20 127 307 2101;+20 114 044 7818;+20 101 592 9494,+201273072101,+201273072101 | +201140447818 | +201015929494,,valid,gynaecology,Obstetrics and Gynecology,,,,,,,,,,,,duplicate_of:osm:node:14197876365
+osm:way:32694180,OpenStreetMap,hospital,مستشفى العاملين بقطاع البترول,مستشفى العاملين بقطاع البترول,مستشفى العاملين بقطاع البترول,Petrolium Hospital,,,30.064637,31.346519,,,,,missing,,,,,,,,,,,,,,duplicate_of:osm:node:4362086147
+osm:way:97252486,OpenStreetMap,hospital,المركز الطبى العالمى,المركز الطبى العالمى,المركز الطبى العالمى,International Medical Centre,,,30.194185,31.656664,16221,,,16221,hotline_only,,,,,,,,,,,,2026-06-02T21:00:00Z,osm_check_date,duplicate_of:osm:node:10033391519
+osm:way:315327020,OpenStreetMap,hospital,مستشفي فيني وحدة الغسيل الكلوي,مستشفي فيني وحدة الغسيل الكلوي,مستشفي فيني وحدة الغسيل الكلوي,Finey Hospital,,,30.041436,31.214306,,,,,missing,,,,,,,,,,,,,,duplicate_of:osm:node:3208430197
+osm:way:692459632,OpenStreetMap,hospital,One Day Surgeries Hospital,One Day Surgeries Hospital,,One Day Surgeries Hospital,,,30.087406,31.273072,,,,,missing,general;surgery,General Medicine;Surgery,,,,,,,,,,,,duplicate_of:osm:node:6500318660
+osm:way:769964776,OpenStreetMap,hospital,مستشفى السلام الدولى,مستشفى السلام الدولى,مستشفى السلام الدولى,As-Salam International Hospital,,,29.984838,31.230606,,,,,missing,,,,,,,,,,,,2026-08-21T21:00:00Z,osm_check_date,duplicate_of:osm:relation:19513748
+osm:way:984675353,OpenStreetMap,hospital,مركز صحه زنين الحضري,مركز صحه زنين الحضري,مركز صحه زنين الحضري,Zenien urban Health center,,,30.031135,31.187055,,,,,missing,community,,community,,,,,,,,,,,duplicate_of:osm:way:984675352
+osm:way:984675354,OpenStreetMap,hospital,مركز صحه زنين الحضري,مركز صحه زنين الحضري,مركز صحه زنين الحضري,Zenien urban Health center,,,30.031075,31.18683,,,,,missing,community,,community,,,,,,,,,,,duplicate_of:osm:way:984675352
+osm:way:1217194799,OpenStreetMap,hospital,9th Street Clinics,9th Street Clinics,عيادات شارع 9,9th Street Clinics,,,30.011655,31.303307,,,,,missing,general;dentistry;ophthalmology;orthodontics;intensive;dermatology;physiatry,General Medicine;Dentistry;Ophthalmology;Emergency and Intensive Care;Dermatology;Physical Therapy,,,,,,,,,,,,duplicate_of:osm:node:11278273768

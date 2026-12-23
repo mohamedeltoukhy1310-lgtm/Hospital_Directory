@@ -1,0 +1,100 @@
+﻿district_or_governorate,specialty,n_facilities
+(unknown),(no specialty),241
+(unknown),Dentistry,32
+(unknown),Psychiatry,23
+(unknown),Cardiology,20
+(unknown),Ophthalmology,18
+(unknown),Obstetrics and Gynecology,16
+(unknown),General Medicine,12
+(unknown),Orthopedics,12
+(unknown),Nephrology,10
+(unknown),Geriatrics,9
+(unknown),Pediatrics,9
+(unknown),Fertility and Reproductive Medicine,8
+(unknown),Gastroenterology,8
+(unknown),Oncology,8
+(unknown),Radiology,8
+(unknown),Dermatology,7
+(unknown),Surgery,6
+(unknown),Urology,6
+(unknown),Physical Therapy,4
+(unknown),ENT,3
+(unknown),Emergency and Intensive Care,3
+(unknown),Hematology,3
+(unknown),Laboratory and Pathology,3
+(unknown),Neurology,3
+(unknown),Plastic Surgery,3
+(unknown),Endocrinology and Diabetes,2
+(unknown),Allergy and Immunology,1
+(unknown),Pulmonology,1
+(unknown),Rheumatology,1
+Cairo,(no specialty),173
+Cairo,General Medicine,6
+Cairo,Ophthalmology,3
+Cairo,Surgery,3
+Cairo,ENT,2
+Cairo,Neurology,2
+Cairo,Obstetrics and Gynecology,2
+Cairo,Orthopedics,2
+Cairo,Pediatrics,2
+Cairo,Psychiatry,2
+Cairo,Urology,2
+Cairo,Cardiology,1
+Cairo,Dentistry,1
+Cairo,Dermatology,1
+Cairo,Emergency and Intensive Care,1
+Cairo,Gastroenterology,1
+Cairo,Geriatrics,1
+Cairo,Nephrology,1
+Cairo,Physical Therapy,1
+Cairo,Plastic Surgery,1
+Cairo,Pulmonology,1
+Cairo,Radiology,1
+Giza,(no specialty),35
+Giza,Cardiology,1
+Giza,Dermatology,1
+Giza,ENT,1
+Giza,Endocrinology and Diabetes,1
+Giza,Gastroenterology,1
+Giza,General Medicine,1
+Giza,Laboratory and Pathology,1
+Giza,Nephrology,1
+Giza,Obstetrics and Gynecology,1
+Giza,Oncology,1
+Giza,Pediatrics,1
+Second District,Cardiology,1
+Second District,Gastroenterology,1
+Second District,Neurology,1
+Second District,Orthopedics,1
+Second District,Pediatrics,1
+Second District,Urology,1
+البساتين,(no specialty),1
+التجمع الثالث,(no specialty),1
+الجيزه,Pediatrics,1
+الدرب الاحمر,(no specialty),1
+الدقى,(no specialty),4
+الدقى,Cardiology,1
+الدقى,Gastroenterology,1
+الدقى,Nephrology,1
+الدقى,Neurology,1
+الدقى,Ophthalmology,1
+الدقى,Pulmonology,1
+الدقى,Surgery,1
+الزمالك,(no specialty),1
+الزيتون القبليه,(no specialty),1
+الساحل,(no specialty),1
+العجوزه,Oncology,1
+المقطم,Dentistry,1
+المقطم,Dermatology,1
+المقطم,General Medicine,1
+المقطم,Ophthalmology,1
+المقطم,Physical Therapy,1
+الهايكستب,(no specialty),2
+اول مدينة نصر,(no specialty),3
+دار السلام,(no specialty),1
+مصر الجديده,(no specialty),5
+مصر الجديده,Dentistry,1
+مصر الجديده,Dermatology,1
+مصر الجديده,Plastic Surgery,1
+مصر القديمة,(no specialty),1
+منطقة خدمات,(no specialty),1

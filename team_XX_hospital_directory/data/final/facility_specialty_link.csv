@@ -1,0 +1,311 @@
+﻿facility_id,specialty,specialty_source,name_display,district_or_governorate
+fac_00003,Geriatrics,Wikipedia,مستشفى فلسطين,Cairo
+fac_00011,Geriatrics,Wikipedia,المركز الطبى العالمى,
+fac_00018,Ophthalmology,Wikipedia,clean vision laser centre,Cairo
+fac_00032,Oncology,Wikipedia,مؤسسة مستشفى سرطان الأطفال,
+fac_00033,Psychiatry,OSM + Wikipedia,مستشفي حلوان للصحة النفسية,
+fac_00044,General Medicine,OSM,مستشفى التأمين الصحى,Cairo
+fac_00045,Ophthalmology,Wikipedia,العيون الدولي,الدقى
+fac_00050,Cardiology,OSM,مستشفى الشيخ زايد التخصصي,Cairo
+fac_00050,ENT,OSM,مستشفى الشيخ زايد التخصصي,Cairo
+fac_00050,Emergency and Intensive Care,OSM,مستشفى الشيخ زايد التخصصي,Cairo
+fac_00050,Gastroenterology,OSM,مستشفى الشيخ زايد التخصصي,Cairo
+fac_00050,General Medicine,OSM,مستشفى الشيخ زايد التخصصي,Cairo
+fac_00050,Nephrology,OSM,مستشفى الشيخ زايد التخصصي,Cairo
+fac_00050,Neurology,OSM,مستشفى الشيخ زايد التخصصي,Cairo
+fac_00050,Obstetrics and Gynecology,OSM,مستشفى الشيخ زايد التخصصي,Cairo
+fac_00050,Ophthalmology,OSM,مستشفى الشيخ زايد التخصصي,Cairo
+fac_00050,Orthopedics,OSM,مستشفى الشيخ زايد التخصصي,Cairo
+fac_00050,Physical Therapy,OSM,مستشفى الشيخ زايد التخصصي,Cairo
+fac_00050,Pulmonology,OSM,مستشفى الشيخ زايد التخصصي,Cairo
+fac_00050,Surgery,OSM,مستشفى الشيخ زايد التخصصي,Cairo
+fac_00050,Urology,OSM,مستشفى الشيخ زايد التخصصي,Cairo
+fac_00051,Psychiatry,OSM,مستشفى بهمان,Cairo
+fac_00162,Plastic Surgery,OSM,Dr. Hamed Kadry Plastic Surgery Clinic عيادة أ.د حامد قدري لجراحات التجميل,Cairo
+fac_00162,Surgery,OSM,Dr. Hamed Kadry Plastic Surgery Clinic عيادة أ.د حامد قدري لجراحات التجميل,Cairo
+fac_00170,General Medicine,OSM,المستشفى الدولية للمسالك البولية,
+fac_00170,Nephrology,OSM,المستشفى الدولية للمسالك البولية,
+fac_00170,Pediatrics,OSM,المستشفى الدولية للمسالك البولية,
+fac_00170,Surgery,OSM,المستشفى الدولية للمسالك البولية,
+fac_00170,Urology,OSM,المستشفى الدولية للمسالك البولية,
+fac_00171,Dermatology,OSM,كيوتس عيادة الجلدية,
+fac_00176,Dentistry,OSM,9th Street Clinic,المقطم
+fac_00176,Dermatology,OSM,9th Street Clinic,المقطم
+fac_00176,General Medicine,OSM,9th Street Clinic,المقطم
+fac_00176,Ophthalmology,OSM,9th Street Clinic,المقطم
+fac_00176,Physical Therapy,OSM,9th Street Clinic,المقطم
+fac_00177,General Medicine,OSM,Pearl Hospitals,Cairo
+fac_00185,Dentistry,OSM,101 Clinics,
+fac_00185,Dermatology,OSM,101 Clinics,
+fac_00185,Physical Therapy,OSM,101 Clinics,
+fac_00185,Plastic Surgery,OSM,101 Clinics,
+fac_00187,Fertility and Reproductive Medicine,OSM,عيادة الذكورة,
+fac_00188,Physical Therapy,OSM,عيادة العلاج الطبيغى,
+fac_00189,Dermatology,OSM,عيادة الجلدية,
+fac_00190,Endocrinology and Diabetes,OSM,عيادة السكر و عيادة الغدد و عيادة السمنة و التغذية,
+fac_00191,Ophthalmology,OSM,عيادة الرمد,
+fac_00193,Surgery,OSM,عيادة الجراحة,
+fac_00194,General Medicine,OSM,عيادة الباطنة و عيادة جراحة مخ و اعصاب,
+fac_00195,Orthopedics,OSM,عيادة العظام,
+fac_00196,General Medicine,OSM,عيادة الباطنة و القلب و المتوطنة,
+fac_00197,Rheumatology,OSM,عيادة الروماتزم,
+fac_00198,Neurology,OSM,عيادة مخ وأعصاب والصدر,
+fac_00199,ENT,OSM,عيادة السمعيات,
+fac_00200,Hematology,OSM,عيادة أمراض الدم,
+fac_00201,Dermatology,OSM,ليزر الجلدية,
+fac_00202,Ophthalmology,OSM,ليزر الرمد,
+fac_00203,General Medicine,OSM,مبنى بنك الدم و عيادة طب الأسرة,
+fac_00209,Neurology,OSM,مستشفى نيوراسبتاليا,
+fac_00209,Orthopedics,OSM,مستشفى نيوراسبتاليا,
+fac_00210,Geriatrics,OSM,مستشفى فوقية,
+fac_00212,Dentistry,OSM,Beshara Dental Clinic - دكتور عماد بشارة,
+fac_00214,Emergency and Intensive Care,OSM,مستشفى المحور,
+fac_00214,Orthopedics,OSM,مستشفى المحور,
+fac_00214,Physical Therapy,OSM,مستشفى المحور,
+fac_00214,Surgery,OSM,مستشفى المحور,
+fac_00217,Cardiology,OSM,مركز مصر للقلب والقسطرة و الرعاية المركزة,الدقى
+fac_00217,Gastroenterology,OSM,مركز مصر للقلب والقسطرة و الرعاية المركزة,الدقى
+fac_00217,Nephrology,OSM,مركز مصر للقلب والقسطرة و الرعاية المركزة,الدقى
+fac_00217,Neurology,OSM,مركز مصر للقلب والقسطرة و الرعاية المركزة,الدقى
+fac_00217,Pulmonology,OSM,مركز مصر للقلب والقسطرة و الرعاية المركزة,الدقى
+fac_00217,Surgery,OSM,مركز مصر للقلب والقسطرة و الرعاية المركزة,الدقى
+fac_00219,Psychiatry,OSM,مستشفى المشفى,
+fac_00220,Psychiatry,OSM,مستسفى المطار للصحة النفسية وعلاج الإدمان,
+fac_00221,ENT,OSM,د. لؤي الشرقاوي,
+fac_00226,Surgery,OSM,عيادات الهدى التخصصية جراحة عامة,
+fac_00227,Radiology,OSM,عيادات بيت الحكمة التخصصية تحاليل طبية و اشعة,
+fac_00228,Dentistry,OSM,DentaLight,
+fac_00229,Dentistry,OSM,Natural Beauty,
+fac_00229,Dermatology,OSM,Natural Beauty,
+fac_00229,Physical Therapy,OSM,Natural Beauty,
+fac_00229,Plastic Surgery,OSM,Natural Beauty,
+fac_00231,Dentistry,OSM,دكتورة اية اسنان,
+fac_00232,Orthopedics,OSM,دكتور خالد عبد الحليم حافظ عظام,
+fac_00233,Plastic Surgery,OSM,دكتور ايمن عبد الحميد بدوية جراحة تجميل,
+fac_00234,Obstetrics and Gynecology,OSM,دكتورة الهام شطا نساء وتوليد,
+fac_00235,Cardiology,OSM,دكتور اسلام وصفي زاهر قلب,
+fac_00236,Dentistry,OSM,Easy Plus Dental Care,
+fac_00238,Dentistry,OSM,دكتورة ايمان محمود الدغيدي اسنان,
+fac_00238,Radiology,OSM,دكتورة ايمان محمود الدغيدي اسنان,
+fac_00239,Pediatrics,OSM,دكتور احمد عبده الازهري جراحة اطفال,
+fac_00239,Surgery,OSM,دكتور احمد عبده الازهري جراحة اطفال,
+fac_00240,Fertility and Reproductive Medicine,OSM,دكتور محمد يونس نساء وتوليد,
+fac_00240,Obstetrics and Gynecology,OSM,دكتور محمد يونس نساء وتوليد,
+fac_00241,Fertility and Reproductive Medicine,OSM,دكتور عز الدين الورواري نساء وتوليد,
+fac_00241,Obstetrics and Gynecology,OSM,دكتور عز الدين الورواري نساء وتوليد,
+fac_00244,Neurology,OSM,دكتور مصطفى محسن ابو الليل مخ واعصاب وعمود فقري,
+fac_00245,Orthopedics,OSM,دكتور احمد سمير بشندي عظام,
+fac_00246,Orthopedics,OSM,دكتور احمد جوده الحملاوي عظام,
+fac_00247,ENT,OSM,دكتور ابراهيم الغنام انف واذن وحنجرة,
+fac_00248,Fertility and Reproductive Medicine,OSM,دكتور طه عبد الناصر الفار مسالك بولية,
+fac_00248,Urology,OSM,دكتور طه عبد الناصر الفار مسالك بولية,
+fac_00249,Pediatrics,OSM,دكتور مصطفى عزازي اطفال,
+fac_00250,Hematology,OSM,دكتور ابراهيم عبد العزيز ملش اورام,
+fac_00250,Oncology,OSM,دكتور ابراهيم عبد العزيز ملش اورام,
+fac_00251,Pediatrics,OSM,دكتور خالد عبد الحليم حفني جراحة اطفال,
+fac_00252,Gastroenterology,OSM,دكتور شعبان الازهري جهاز هضمي,
+fac_00253,Dentistry,OSM,Marble Smile,
+fac_00254,Nephrology,OSM,دكتور طارق البشلاوي كلى,
+fac_00255,Fertility and Reproductive Medicine,OSM,دكتور صلاح زيدان مسالك بولية,
+fac_00255,Urology,OSM,دكتور صلاح زيدان مسالك بولية,
+fac_00256,Cardiology,OSM,دكتور كريم محمد زكي قلب,
+fac_00257,Dentistry,OSM,All Smile,
+fac_00258,Gastroenterology,OSM,دكتور محمد محمود نبيل كبد,
+fac_00258,Radiology,OSM,دكتور محمد محمود نبيل كبد,
+fac_00259,Pediatrics,OSM,دكتورة ريم ابراهيم اسماعيل اطفال,
+fac_00260,Orthopedics,OSM,دكتور صالح البقري عظام,
+fac_00262,Dermatology,OSM,عيادة الفريدة تجميل,
+fac_00263,Pediatrics,OSM,دكتور جمال محمود البطران اطفال,
+fac_00265,Radiology,OSM,مركز الرحمن اشعة,
+fac_00266,Obstetrics and Gynecology,OSM,مركز نور الرحمن للولادة,
+fac_00267,Cardiology,OSM,مركز عباد الرحمن الحديث لجراحات النساء والتوليد,
+fac_00267,Emergency and Intensive Care,OSM,مركز عباد الرحمن الحديث لجراحات النساء والتوليد,
+fac_00267,Obstetrics and Gynecology,OSM,مركز عباد الرحمن الحديث لجراحات النساء والتوليد,
+fac_00268,Obstetrics and Gynecology,OSM,مستشفى ناصر التخصصي للولادة والجراحة,
+fac_00269,Dentistry,OSM,دكتور محمود سعد الروبي تركيبات اسنان,
+fac_00270,Dentistry,OSM,دكتور عبد الله شعبان السيد اسنان,
+fac_00271,Obstetrics and Gynecology,OSM,دكتور هاني السلاموني نساء وتوليد,
+fac_00272,Obstetrics and Gynecology,OSM,دكتور احمد السمين نساء وتوليد,
+fac_00273,Obstetrics and Gynecology,OSM,دكتور خالد الامير نساء وتوليد,
+fac_00274,Obstetrics and Gynecology,OSM,دكتور مصطفى العسيلي نساء وتوليد,
+fac_00275,Obstetrics and Gynecology,OSM,دكتور حمدي احمد نساء وتوليد,
+fac_00276,Dentistry,OSM,دكتور عمر عبد العزيز تقويم اسنان,
+fac_00277,Dentistry,OSM,دكتور محمد بخيت تركيبات اسنان,
+fac_00278,Dentistry,OSM,دكتورة شيماء صلاح اسنان,
+fac_00279,Dentistry,OSM,دكتورة الاء اسنان,
+fac_00280,Dentistry,OSM,دكتور محمد عباس حلمي اسنان,
+fac_00281,Dentistry,OSM,Mr. Tooth,
+fac_00282,Dentistry,OSM,Clinic 9,
+fac_00283,Dermatology,OSM,دكتورة بسمة عاطف شهاب تجميل,
+fac_00284,Dentistry,OSM,Blue Waves,
+fac_00284,Radiology,OSM,Blue Waves,
+fac_00285,Dentistry,OSM,مركز المروة تركيبات اسنان,
+fac_00286,Dentistry,OSM,دكتور محمد صافي اسنان,
+fac_00289,Dentistry,OSM,دكتور محمد عطا اسنان,
+fac_00290,Dentistry,OSM,Shiny Smile,
+fac_00291,Dentistry,OSM,دكتور وليد مريود اسنان,
+fac_00292,Dentistry,OSM,دكتورة سمية علاء اسنان,
+fac_00293,General Medicine,OSM,دكتور محمود علام باطنة,
+fac_00296,General Medicine,OSM,دكتور كمال الدين حسين باطنة,
+fac_00297,Ophthalmology,OSM,دكتور محمد عيد عبد السلام عيون,
+fac_00298,Dentistry,OSM,دكتور شريف حمدي اسنان,
+fac_00299,Dentistry,OSM,دكتور اسامة محمد اسنان,
+fac_00300,Orthopedics,OSM,دكتور ايمن ماهر لبيب عظام,
+fac_00301,Ophthalmology,OSM,دكتور محمد معتز مراد المرزوقي عيون,
+fac_00305,Dentistry,OSM,دكتور ايمن سليم اسنان,
+fac_00306,Ophthalmology,OSM,دكتورة داليا محمد نبيه الجوهري عيون,
+fac_00307,Dentistry,OSM,دكتور اسنان,
+fac_00308,Fertility and Reproductive Medicine,OSM,دكتور احمد عيد رفاعي مسالك بولية,
+fac_00308,Urology,OSM,دكتور احمد عيد رفاعي مسالك بولية,
+fac_00309,Dentistry,OSM,دكتور والي اسنان,
+fac_00310,Allergy and Immunology,OSM,عيادة مصر,
+fac_00310,Cardiology,OSM,عيادة مصر,
+fac_00310,Endocrinology and Diabetes,OSM,عيادة مصر,
+fac_00310,Fertility and Reproductive Medicine,OSM,عيادة مصر,
+fac_00310,Gastroenterology,OSM,عيادة مصر,
+fac_00310,General Medicine,OSM,عيادة مصر,
+fac_00310,Hematology,OSM,عيادة مصر,
+fac_00310,Laboratory and Pathology,OSM,عيادة مصر,
+fac_00310,Nephrology,OSM,عيادة مصر,
+fac_00310,Obstetrics and Gynecology,OSM,عيادة مصر,
+fac_00310,Oncology,OSM,عيادة مصر,
+fac_00310,Urology,OSM,عيادة مصر,
+fac_00311,Cardiology,OSM,عيادة مصر,Giza
+fac_00311,Dermatology,OSM,عيادة مصر,Giza
+fac_00311,ENT,OSM,عيادة مصر,Giza
+fac_00311,Endocrinology and Diabetes,OSM,عيادة مصر,Giza
+fac_00311,Gastroenterology,OSM,عيادة مصر,Giza
+fac_00311,General Medicine,OSM,عيادة مصر,Giza
+fac_00311,Laboratory and Pathology,OSM,عيادة مصر,Giza
+fac_00311,Nephrology,OSM,عيادة مصر,Giza
+fac_00311,Obstetrics and Gynecology,OSM,عيادة مصر,Giza
+fac_00311,Oncology,OSM,عيادة مصر,Giza
+fac_00311,Pediatrics,OSM,عيادة مصر,Giza
+fac_00312,Obstetrics and Gynecology,OSM,دكتورة انتصار متولي النبراوي نساء وتوليد,
+fac_00315,Cardiology,OSM,Town Hospital,Second District
+fac_00315,Gastroenterology,OSM,Town Hospital,Second District
+fac_00315,Neurology,OSM,Town Hospital,Second District
+fac_00315,Orthopedics,OSM,Town Hospital,Second District
+fac_00315,Pediatrics,OSM,Town Hospital,Second District
+fac_00315,Urology,OSM,Town Hospital,Second District
+fac_00324,Radiology,OSM,Al Ahram Scan,
+fac_00334,Ophthalmology,OSM,مركز عناية العيون,
+fac_00356,Urology,OSM,دكتور محمد جلال الشيخ مسالك بولية,
+fac_00391,Cardiology,OSM,Heart Center,
+fac_00392,Laboratory and Pathology,OSM,Bio Lab,
+fac_00393,Pediatrics,OSM,Tabarak,
+fac_00406,Ophthalmology,OSM,مغربي للعيون,
+fac_00410,Neurology,OSM,NEUROMED - Centre de neurochirurgie intégré,Cairo
+fac_00411,Dentistry,OSM,Seniors Dental Clinic,
+fac_00420,General Medicine,OSM,One Day Surgeries Hospital,
+fac_00420,Surgery,OSM,One Day Surgeries Hospital,
+fac_00423,Dentistry,OSM,Touches Clinic,مصر الجديده
+fac_00423,Dermatology,OSM,Touches Clinic,مصر الجديده
+fac_00423,Plastic Surgery,OSM,Touches Clinic,مصر الجديده
+fac_00427,General Medicine,OSM,Elsalam Hospital مستشفى السلام,Cairo
+fac_00428,Pediatrics,OSM,استشاري جراحة الأطفال - دكتور/ خالد صلاح - Dr/ Khaled Salah,الجيزه
+fac_00431,Radiology,OSM,مركز مصر للأشعة,
+fac_00432,Dentistry,OSM,Bright dental center,
+fac_00436,Pediatrics,OSM,عيادة د.أشرف سيد كامل لطب الأطفال,Cairo
+fac_00443,Radiology,OSM,تكنو سكان,
+fac_00451,General Medicine,OSM,مركز طبي عابدين (ابو طبل),
+fac_00457,Orthopedics,OSM,د. ملك نادر,
+fac_00459,Cardiology,OSM,دكتور حسام قنديل,
+fac_00466,Cardiology,OSM,عيادة كريم سعيد,
+fac_00467,Fertility and Reproductive Medicine,OSM,Dr. Hani Allawy Clinic,
+fac_00467,Obstetrics and Gynecology,OSM,Dr. Hani Allawy Clinic,
+fac_00476,Dentistry,OSM,مستشفى أحمد ماهر التعليمى,Cairo
+fac_00476,Dermatology,OSM,مستشفى أحمد ماهر التعليمى,Cairo
+fac_00476,ENT,OSM,مستشفى أحمد ماهر التعليمى,Cairo
+fac_00476,General Medicine,OSM,مستشفى أحمد ماهر التعليمى,Cairo
+fac_00476,Obstetrics and Gynecology,OSM,مستشفى أحمد ماهر التعليمى,Cairo
+fac_00476,Ophthalmology,OSM,مستشفى أحمد ماهر التعليمى,Cairo
+fac_00476,Orthopedics,OSM,مستشفى أحمد ماهر التعليمى,Cairo
+fac_00476,Pediatrics,OSM,مستشفى أحمد ماهر التعليمى,Cairo
+fac_00476,Psychiatry,OSM,مستشفى أحمد ماهر التعليمى,Cairo
+fac_00476,Radiology,OSM,مستشفى أحمد ماهر التعليمى,Cairo
+fac_00476,Surgery,OSM,مستشفى أحمد ماهر التعليمى,Cairo
+fac_00476,Urology,OSM,مستشفى أحمد ماهر التعليمى,Cairo
+fac_00477,Gastroenterology,OSM,معمل الانصارى,
+fac_00477,Laboratory and Pathology,OSM,معمل الانصارى,
+fac_00483,Oncology,OSM,مركز ألفا كيور,العجوزه
+fac_00488,General Medicine,OSM,مسشتفى الجمهورية التعليمى,Cairo
+fac_00489,Emergency and Intensive Care,OSM,Alaa Ezzat Hospital,
+fac_00489,General Medicine,OSM,Alaa Ezzat Hospital,
+fac_00490,Oncology,OSM,مستشفى بهية,
+fac_00493,Psychiatry,OSM,مركز : علاج إدمان و طب نفسي,
+fac_00494,Pulmonology,OSM,مستشفى الامراض الصدرية بالعباسية,
+fac_00514,Psychiatry,OSM,مستشفى العباسية للصحة النفسية,
+fac_00546,Obstetrics and Gynecology,OSM,مستشفى الندى,
+fac_00549,General Medicine,OSM,مستشفى الاقباط,
+fac_00561,General Medicine,OSM,مستشفى بولاق الدكرور العام,
+fac_00569,Orthopedics,Wikipedia,As Salam International Hospital,
+fac_00570,Orthopedics,Wikipedia,National institute for neuromotor system Imbaba,
+fac_00571,Orthopedics,Wikipedia,Helal Hospital - Specializing in bone surgery,
+fac_00572,Ophthalmology,Wikipedia,Watany Eye Hospitals,
+fac_00573,Ophthalmology,Wikipedia,Dr Khalil Eye Clinic,
+fac_00574,Ophthalmology,Wikipedia,Rowad Eye Hospital - Cairo,
+fac_00575,Ophthalmology,Wikipedia,Dar el Oyoun Eye Hospital,
+fac_00576,Ophthalmology,Wikipedia,Research Institute of Ophthalmology,
+fac_00577,Ophthalmology,Wikipedia,Maghrabi Eye Hospital & Centers,
+fac_00578,Ophthalmology,Wikipedia,National Institute for Eye Diseases and Surgery,
+fac_00579,Ophthalmology,Wikipedia,Suzan Mubarak Center for Eye Tumor,
+fac_00580,Ophthalmology,Wikipedia,Mostafa Kamel Military Hospital - Alexandria,
+fac_00581,Ophthalmology,Wikipedia,German Hospital - Alexandria,
+fac_00582,Ophthalmology,Wikipedia,Sharkia Eye Center,
+fac_00583,Geriatrics,Wikipedia,Ain Shams University Hospital (Geriatric Medicine Department and Geriatrics ICU),
+fac_00584,Geriatrics,Wikipedia,Center of Elderly Care (Helwan University),
+fac_00585,Geriatrics,Wikipedia,Boulaq Al-Dakror Hospital (Ministry of Health and Population),
+fac_00586,Geriatrics,Wikipedia,Al-Mataryia Hospital (Ministry of Health and Population),
+fac_00587,Geriatrics,Wikipedia,El-Sahel Hospital (Ministry of Health and Population),
+fac_00588,Cardiology,Wikipedia,Dar Al Fouad Hospital (Heart clinic and surgery),
+fac_00589,Cardiology,Wikipedia,Nasser Institute for Search and Treatment,
+fac_00590,Cardiology,Wikipedia,National Heart Institute (Egypt),
+fac_00591,Cardiology,Wikipedia,International Medical Center (Cairo,
+fac_00592,Cardiology,Wikipedia,Mehalla Cardiac Center,
+fac_00593,Cardiology,Wikipedia,Port-Said Cardiac Center,
+fac_00594,Cardiology,Wikipedia,Cairo Center for Heart Catheter (Cairo Cath),
+fac_00595,Cardiology,Wikipedia,Heliopolis Heart Center - Heliopolois,
+fac_00596,Cardiology,Wikipedia,Cardioscan,
+fac_00597,Cardiology,Wikipedia,Alexandria Center for Heart Catheter,
+fac_00598,Cardiology,Wikipedia,International Heart Center - Alexandria,
+fac_00600,Cardiology,Wikipedia,Elborg Hospital,
+fac_00601,Cardiology,Wikipedia,Ismailia Cardiac Center - Ismailia,
+fac_00602,Nephrology,Wikipedia,Al Salam International Hospital,
+fac_00603,Nephrology,Wikipedia,Egyptian Medical Services Co. (EMS) - Cairo Dialysis Center,
+fac_00604,Nephrology,Wikipedia,Egyptian Medical Services Co. (EMS) - Sharm El Sheikh Dialysis Center,
+fac_00605,Nephrology,Wikipedia,Egyptian Medical Services Co. (EMS) - Hurghada Dialysis Center,
+fac_00606,Nephrology,Wikipedia,El Salam Hospital (kidney center),
+fac_00607,Nephrology,Wikipedia,Kidney stones disintegration centers - ElKatteb Center,
+fac_00608,Nephrology,Wikipedia,The National Institute for kidney,
+fac_00609,Gastroenterology,Wikipedia,The National Institute for Liver Diseases (Menofya),
+fac_00610,Gastroenterology,Wikipedia,International Center for Digestive System Diseases,
+fac_00611,Gastroenterology,Wikipedia,Theodor Bilharz Research Institute,
+fac_00612,Gastroenterology,Wikipedia,Elixir Gastro - Hepatic Care Center,
+fac_00613,Obstetrics and Gynecology,Wikipedia,Gohar Hospital & Women's Health Clinic,
+fac_00614,Pediatrics,Wikipedia,Abu El Reish Pediatrics Hospital,
+fac_00615,Pediatrics,Wikipedia,Children Hospital,
+fac_00616,Psychiatry,Wikipedia,Heliopolis Psychiatric Hospital,
+fac_00617,Psychiatry,Wikipedia,Abbassia Psychiatric Hospital,
+fac_00618,Psychiatry,Wikipedia,Behman Psychiatric Hospital,
+fac_00620,Psychiatry,Wikipedia,Aldar Hospital,
+fac_00621,Psychiatry,Wikipedia,Maamora Psychiatric Hospital,
+fac_00622,Psychiatry,Wikipedia,Khanka Psychiatric Hospital,
+fac_00623,Psychiatry,Wikipedia,Port Said Psychiatric Hospital,
+fac_00624,Psychiatry,Wikipedia,Asiut Psychiatric Hospital,
+fac_00625,Psychiatry,Wikipedia,Psychological Medicine Hospital - Dr. Adel Sadek,
+fac_00626,Psychiatry,Wikipedia,Dr.Omar Shaheen Psychiatric Hospital,
+fac_00627,Psychiatry,Wikipedia,Maadi Palace for Psychometrics,
+fac_00628,Psychiatry,Wikipedia,Al Mokkatum Hospital,
+fac_00630,Psychiatry,Wikipedia,Abu el-Azayem Psychiatric Hospital,
+fac_00631,Psychiatry,Wikipedia,Rehab Hospital,
+fac_00632,Psychiatry,Wikipedia,Dr. Gamal Aboul Azayem Psychiatric Hospitals,
+fac_00633,Psychiatry,Wikipedia,Sleep Care Clinic (Sleep Disorders Center),
+fac_00634,Psychiatry,Wikipedia,Al Mashfa Psychiatric Hospital and Resort,
+fac_00635,Psychiatry,Wikipedia,Agiad Psychiatric Hospital,
+fac_00636,Geriatrics,Wikipedia,Psychometrics - Behman Psychiatric Hospital,
+fac_00638,Geriatrics,Wikipedia,Al Mokkatum Psychiatric Hospital,
+fac_00640,Oncology,Wikipedia,Alfacure Oncology Center,
+fac_00641,Oncology,Wikipedia,National Cancer Institute (Egypt),
+fac_00642,Oncology,Wikipedia,Syzium Center Kasser el Eini,
+fac_00643,Oncology,Wikipedia,Egypt International Center,

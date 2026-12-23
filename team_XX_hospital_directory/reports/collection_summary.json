@@ -1,0 +1,16 @@
+{
+  "project": "Greater Cairo Hospital & Clinic Directory",
+  "stage": "ingestion",
+  "responsibility": "Data Collection & Ingestion",
+  "run_mode": "offline",
+  "raw_integrity_verified": true,
+  "generated_at_utc": "2026-12-15T20:32:12Z",
+  "osm_raw_file": "data/raw/osm_cairo_giza_20261210T184312Z.json",
+  "osm_extracted_rows": 493,
+  "geonames_raw_file": "data/raw/geonames_egypt_20261210T184312Z.zip",
+  "geonames_raw_rows": 35031,
+  "geonames_hospital_rows": 194,
+  "osm_interim_file": "data/interim/osm_hospitals_clinics_extracted.csv",
+  "geonames_interim_file": "data/interim/geonames_hospitals.csv",
+  "manifest_file": "data/raw/MANIFEST.csv"
+}

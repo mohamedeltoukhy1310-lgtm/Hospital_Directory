@@ -1,0 +1,8 @@
+n_sources,source_combo,n_facilities
+1,OSM,400
+1,Wikipedia,129
+1,GeoNames,109
+2,OSM + GeoNames,23
+2,OSM + Wikipedia,19
+2,GeoNames + Wikipedia,3
+3,OSM + GeoNames + Wikipedia,7

@@ -1,0 +1,5 @@
+﻿file,source_url,retrieved_at_utc,sha256,rows,notes
+data/raw/geonames_egypt_20261210T184312Z.txt,https://download.geonames.org/export/dump/EG.zip,2026-12-10T18:44:41Z,5747ded3c4d746e4d1d3501fcbb9e7a0736f777cb2ee76644029253506b3271d,35031,Unmodified EG.txt extracted from the original GeoNames ZIP archive.
+data/raw/geonames_egypt_20261210T184312Z.zip,https://download.geonames.org/export/dump/EG.zip,2026-12-10T18:44:41Z,649db62d50fc3f7ff02023c675c73cfa8b9277b0b548079f019da4383d5af2cd,35031,Original downloaded GeoNames Egypt ZIP archive; rows counted in EG.txt.
+data/raw/osm_cairo_giza_20261210T184312Z.json,https://overpass-api.de/api/interpreter,2026-12-10T18:44:18Z,e31e9125c882bd3bdd559b619cc5cd1928deb6a3256677c7a8b9c2e73ed70a01,493,Untouched raw Overpass JSON response for Cairo and Giza hospital/clinic query.
+data/raw/wikipedia_list_of_hospitals_in_egypt_20261215T185634Z.html,https://en.wikipedia.org/wiki/List_of_hospitals_in_Egypt,2026-12-15T18:56:34Z,3f8aea9a8581aaa40a39068dce6eaa7addd5ca75093038cea745d77e205bd095,282,Untouched Wikipedia HTML snapshot (List of hospitals in Egypt); rows = list entries extracted.

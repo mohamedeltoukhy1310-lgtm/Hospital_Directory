@@ -1,0 +1,3 @@
+stage,left,right,rows_left,rows_right,candidate_pairs,confirmed_candidates,one_to_one,one_to_many,many_to_one,many_to_many,merged_pairs,review_pairs,near_but_different_names,left_only,right_only,rows_before,rows_after
+1: OSM <-> GeoNames,OpenStreetMap,GeoNames,449,142,41,30,30,0,0,0,30,11,140,419,112,591,561
+2: (OSM+GeoNames) <-> Wikipedia,OSM+GeoNames facilities,Wikipedia,561,158,131,45,29,4,4,8,29,102,0,532,129,719,690

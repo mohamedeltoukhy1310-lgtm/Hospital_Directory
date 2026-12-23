@@ -1,0 +1,6 @@
+item,rows
+"input records (OSM + GeoNames + Wikipedia, after cleaning)",749
+records merged into another record (duplicates across sources),59
+facilities in facilities_merged.csv,690
+check: input - merged = facilities,690
+"facility-specialty link rows (separate table, not part of the count)",310

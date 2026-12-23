@@ -1,0 +1,62 @@
+# Central settings for the whole pipeline (paths, API addresses, thresholds).
+project:
+  name: "Greater Cairo Hospital & Clinic Directory"
+  contact_email: "zouma136101@gmail.com"   # needed ONLY for live downloads (never for the offline run)
+  user_agent_product: "HospitalDirectoryDataWrangling/1.0"
+
+sources:
+  osm:
+    endpoint: "https://overpass-api.de/api/interpreter"
+    request_timeout_seconds: 180
+    query_timeout_seconds: 120
+    max_retries: 5
+    backoff_seconds: 3
+    english_governorate_names: ["Cairo", "Giza"]
+    arabic_governorate_names: ["القاهرة", "الجيزة", "الجيزه"]
+  geonames:
+    url: "https://download.geonames.org/export/dump/EG.zip"
+    country_code: "EG"
+    hospital_feature_class: "S"
+    hospital_feature_codes: ["HSP"]
+  wikipedia:
+    url: "https://en.wikipedia.org/wiki/List_of_hospitals_in_Egypt"
+    request_timeout_seconds: 45
+    min_delay_seconds: 1            # ethics rule: at least 1 second between requests
+    snapshot_pattern: "wikipedia_list_of_hospitals_in_egypt_*.html"
+
+paths:
+  raw: "data/raw"
+  interim: "data/interim"
+  rejected: "data/rejected"
+  final: "data/final"
+  reports: "reports"
+  figures: "reports/figures"
+  logs: "logs"
+
+# Stage 3 - cleaning & deduplication
+cleaning:
+  bbox: {lat_min: 29.70, lat_max: 30.40, lon_min: 30.80, lon_max: 31.90}   # Greater Cairo (Cairo + Giza)
+  dup_distance_m: 200            # project rule: duplicates = same phone OR similar name within 200 m
+  name_sim_high: 0.88
+  name_sim_review: 0.75
+  wikipedia_keep_sections: ["cairo", "giza", "greater cairo", "specialized hospitals"]
+  trace_seed: 7
+
+# Stage 4 - integration
+integration:
+  match_distance_m: 300          # OSM vs GeoNames place the same building slightly differently
+  wide_distance_m: 2000          # same name 300 m - 2 km apart -> review only
+  name_sim_high: 0.88
+  name_sim_review: 0.75
+  wiki_name_sim_high: 0.92       # Wikipedia has no coordinates/phones -> name must be almost identical
+  trace_seed: 7
+
+# Stage 5 - validation & figures
+validation:
+  bbox: {lat_min: 29.70, lat_max: 30.40, lon_min: 30.80, lon_max: 31.90}
+  phone_regex: '^\+20\d{9,10}$'
+  allowed_facility_types: ["hospital", "clinic"]
+figures:
+  dpi: 150
+  top_n_specialties: 15
+  top_n_districts: 15

@@ -1,0 +1,4 @@
+source,input_rows,clean_rows,rejected_rows,reconciles
+OpenStreetMap,493,449,44,True
+GeoNames,194,142,52,True
+Wikipedia,282,158,124,True
